@@ -1,0 +1,24 @@
+{
+  "name": "project12-b",
+  "version": "1.0.0",
+  "description": "Підсумковий вебпроєкт модуля 1. Розкладку реалізовано за допомогою Flexbox та CSS Grid із gap, потрібні стилі організовано у SCSS-модулі.",
+  "main": "index.js",
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/main.css --no-source-map",
+    "sass:watch": "sass --watch scss/main.scss:css/main.css --no-source-map"
+  },
+  "keywords": [
+    "html5",
+    "css3",
+    "scss",
+    "bem",
+    "responsive"
+  ],
+  "author": "Остап Іваненко",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
+
