@@ -1,0 +1,12 @@
+// =========================================
+// SCSS-міксини (scss/abstracts/_mixins.scss)
+// =========================================
+
+@mixin section-spacing($top, $bottom) {
+  padding-top: $top;
+  padding-bottom: $bottom;
+}
+
+
+
+
